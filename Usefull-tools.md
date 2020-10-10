@@ -1,0 +1,1 @@
+https://github.com/vulgo/IORegistryExplorer/releases
