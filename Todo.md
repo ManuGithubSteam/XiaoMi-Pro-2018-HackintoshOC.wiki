@@ -8,4 +8,4 @@ Finish Undervolting todo
 
 Switch Icons for BitBar
 
-
+Sondertasten Keylaout
