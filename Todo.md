@@ -1,6 +1,6 @@
 Test Airportiwln beta kext
 
-Remaster core OS
+Test new USB Card Reader Driver
 
 Switch Opencore boot Icons
 
