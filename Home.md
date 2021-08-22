@@ -3,7 +3,7 @@ Welcome to the XiaoMi-Pro-2018-HackintoshOC wiki!
 This is my machine:
 
 
-Xiaomi Mi Notebook Pro 15.6
+Xiaomi Mi Notebook Pro 15.6 (TM1701)
 
 Model:
 
