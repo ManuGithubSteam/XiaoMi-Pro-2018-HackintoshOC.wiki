@@ -3,13 +3,13 @@ Welcome to the XiaoMi-Pro-2018-HackintoshOC wiki!
 This is my machine:
 
 
-Xiaomi Mi Notebook Pro 15.6 (TM1701)
+Xiaomi Mi Notebook Pro 15.6 (TM1701 171501-AF)
 
 Model:
 
-mi pro 15.6 a58511dd/cn 2018 version
+mi pro 15.6 171501-AF/cn 2018 version
 
-Xiaomi Mi Notebook Pro 15.6" Fingerprints Intel Core i5-8250U 3.4GHz 8GB RAM 256GB SSD ROM Windows 10 NVMe SSD USB-C HDMI - Space Gray
+Xiaomi Mi Notebook Pro 15.6" Fingerprints Intel Core i7-8550U 3.4GHz 16GB RAM 256GB SSD ROM Windows 11 NVMe SSD USB-C HDMI - Space Gray
 
 General:
 Brand: Xiaomi
@@ -29,13 +29,13 @@ Graphics chipset: NVIDIA GeForce® MX150
 Graphics memory: 2GB GDDR5
 
 System:
-Operating System: Windows 10 Home
-CPU: Intel Core i5-8250U, Quad-Core, 3.4GHzmax
+Operating System: Windows 11 Pro
+CPU: Intel Core i7-8250U, Quad-Core, 3.4GHzmax
 Number of threads:6
 Three-level cache: 8MB
 GPU: Intel UHD Graphics 620
 Graphics Type: Integrated graphics
-RAM: 8GB DDR4, 2400MHz
+RAM: 16GB DDR4, 2400MHz
 ROM: 256GB PCIe × 4 NVMe SSD, 1.5GB
 External Memory: Reserved SSD card slot for hard disk expansion
 
